@@ -1,0 +1,348 @@
+!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Galen - Ready Made Wall & RCC Poles</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #e11d48;
+            --gold-color: #f59e0b;
+            --light-bg: #f8fafc;
+            --text-color: #334155;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--primary-color);
+            color: #94a3b8;
+            padding: 8px 5%;
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+        }
+
+        .top-bar a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--white);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            padding: 100px 5%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #cbd5e1;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #be123c;
+            transform: translateY(-2px);
+        }
+
+        .btn-call {
+            background-color: #22c55e;
+            color: var(--white);
+        }
+
+        .btn-call:hover {
+            background-color: #16a34a;
+            transform: translateY(-2px);
+        }
+
+        /* Section Title */
+        .section-title {
+            text-align: center;
+            margin: 60px 0 30px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: var(--primary-color);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 3px;
+            background: var(--accent-color);
+            bottom: 0;
+            left: 25%;
+        }
+
+        /* Services Grid */
+        .services {
+            padding: 0 5% 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: 0.3s;
+            border-bottom: 4px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .service-card i {
+            font-size: 40px;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        /* Contacts Section */
+        .contacts-section {
+            background: var(--white);
+            padding: 50px 5%;
+            margin-bottom: 60px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .contact-card {
+            padding: 20px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            background: var(--light-bg);
+        }
+
+        .contact-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 8px;
+        }
+
+        .contact-card a {
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 18px;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 25px 5%;
+            margin-top: 40px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 28px; }
+            .nav-links { display: none; }
+            .top-bar { flex-direction: column; text-align: center; gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div><i class="fa-solid fa-location-dot"></i> बड़का रोड (Badka Road)</div>
+        <div>
+            <i class="fa-solid fa-phone"></i> कॉल करें: 
+            <a href="tel:9756863664">9756863664</a> | 
+            <a href="tel:8708809954">8708809954</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo"><i class="fa-solid fa-building-columns"></i> SHRI <span>GALEN</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">होम</a></li>
+                <li><a href="#services">हमारी सेवाएं</a></li>
+                <li><a href="#contact">संपर्क करें</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>श्री गालेन रेडीमेड दीवार एवं RCC पोल</h1>
+        <p>मजबूत, टिकाऊ और आकर्षक रेडीमेड बाउंड्री वॉल, आर.सी.सी. पोल और P.O.P व PVC फॉल्स सीलिंग का भरोसेमंद केंद्र।</p>
+        <div class="btn-group">
+            <a href="tel:9756863664" class="btn btn-call"><i class="fa-solid fa-phone"></i> अभी कॉल करें</a>
+            <a href="https://wa.me/919756863664" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> व्हाट्सएप करें</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="section-title">
+            <h2>हमारी मुख्य सेवाएं</h2>
+        </div>
+        <div class="services">
+            <div class="service-card">
+                <i class="fa-solid fa-border-all"></i>
+                <h3>रेडीमेड बाउंड्री दीवार</h3>
+                <p>खेत, प्लॉट और फैक्ट्री की सुरक्षा के लिए मजबूत और टिकाऊ रेडीमेड कंक्रीट की दीवारें।</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-grip-lines-vertical"></i>
+                <h3>R.C.C. पोल (Poles)</h3>
+                <p>तारबंदी (Fencing) और बाउंड्री के लिए उच्च गुणवत्ता वाले आर.सी.सी. कंक्रीट पोल।</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-house-chimney-crack"></i>
+                <h3>P.O.P & PVC फॉल्स सीलिंग</h3>
+                <p>घर और दुकान की छतों को सुंदर और आधुनिक लुक देने के लिए बेहतरीन P.O.P एवं PVC सीलिंग का काम।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Numbers Section -->
+    <section class="contacts-section" id="contact">
+        <div class="section-title">
+            <h2>संपर्क एवं बुकिंग जानकारी</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h4><i class="fa-solid fa-phone"></i> संपर्क नंबर 1</h4>
+                <a href="tel:9756863664">9756863664</a>
+            </div>
+            <div class="contact-card">
+                <h4><i class="fa-solid fa-phone"></i> संपर्क नंबर 2</h4>
+                <a href="tel:8708809954">8708809954</a>
+            </div>
+            <div class="contact-card">
+                <h4><i class="fa-solid fa-map-location-dot"></i> पता</h4>
+                <p style="margin-top: 5px; font-weight: 600;">बड़का रोड (Badka Road)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Shri Galen Concrete & Construction. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
